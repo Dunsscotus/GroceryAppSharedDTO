@@ -22,3 +22,4 @@ public struct LoginResponseDTO: Decodable, Error {
         self.userId = userId
     }
 }
+
