@@ -7,7 +7,7 @@
 
 import Foundation
 
-public struct RegisterResponceDTO: Decodable {
+public struct RegisterResponseDTO: Decodable {
    
     
    public let error: Bool
